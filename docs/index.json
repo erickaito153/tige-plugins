@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "plugins": [
+    {
+      "manifest": "id = \"github-copilot\"\nname = \"GitHub Copilot\"\nversion = \"0.1.0\"\ntige-api = \"0.1\"\nauthors = [\"Tige contributors\"]\ndescription = \"Get next edit suggestions in Tige from GitHub Copilot. Set up the official Copilot language server and sign in with GitHub from the plugin details. Requires a trusted local project.\"\npermissions = [\"copilot-context\"]\n\n[contributes]\nnext-edit-provider = \"github-copilot\"\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/catalog-v1/github-copilot-0.1.0.zip",
+      "sha256": "e88c409e4a7c399f519ab2b3cf4b14d86f923d9b17f85ffe57b52afe0df2e4b4"
+    },
+    {
+      "manifest": "id = \"tige-material-icons\"\nname = \"Material Icons\"\nversion = \"1.0.0\"\ntige-api = \"0.1\"\ndescription = \"Material file, folder and tool-window icons for Tige.\"\nauthors = [\"cweijan\", \"Material Extensions\"]\n[[contributes.icon-themes]]\npath = \"icons.json\"\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/catalog-v1/tige-material-icons-1.0.0.zip",
+      "sha256": "fe5af92e01b8214bc140d1dd397a69f107d2b02016098803ccb3effd27307e52"
+    },
+    {
+      "manifest": "id = \"theme-vscode-dark-inspired\"\nname = \"VS Code Dark Inspired\"\nversion = \"1.0.0\"\ndescription = \"A custom VS Code Dark+ inspired palette for Tige. Data-only UI and editor theme.\"\nauthors = [\"Local custom theme\"]\ntige-api = \"0.1\"\n\n[[contributes.themes]]\npath = \"themes/vscode-dark.theme.json\"\neditor-scheme = \"themes/vscode-dark.scheme.json\"\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/catalog-v1/theme-vscode-dark-inspired-1.0.0.zip",
+      "sha256": "92170012a5889af7069d60835f525a7f43157bfa1a48ea33d195f7c056e47410"
+    }
+  ]
+}
