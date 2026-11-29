@@ -12,9 +12,9 @@
       "sha256": "fe5af92e01b8214bc140d1dd397a69f107d2b02016098803ccb3effd27307e52"
     },
     {
-      "manifest": "id = \"theme-vscode-dark-inspired\"\nname = \"VS Code Dark Inspired\"\nversion = \"1.0.0\"\ndescription = \"A custom VS Code Dark+ inspired palette for Tige. Data-only UI and editor theme.\"\nauthors = [\"Local custom theme\"]\ntige-api = \"0.1\"\n\n[[contributes.themes]]\npath = \"themes/vscode-dark.theme.json\"\neditor-scheme = \"themes/vscode-dark.scheme.json\"\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/catalog-v1/theme-vscode-dark-inspired-1.0.0.zip",
-      "sha256": "92170012a5889af7069d60835f525a7f43157bfa1a48ea33d195f7c056e47410"
+      "manifest": "id = \"theme-vscode-dark-inspired\"\nname = \"Tige Themes\"\nversion = \"1.1.0\"\ndescription = \"Eight GoLand-inspired workbench and editor themes, including Islands, Darcula, and High Contrast, alongside VS Code Dark Inspired.\"\nauthors = [\"Tige contributors\"]\nchange-notes = \"Adds eight GoLand-inspired themes and keeps your existing VS Code Dark Inspired selection.\"\ntige-api = \"0.1\"\n\n[[contributes.themes]]\npath = \"themes/islands-dark.theme.json\"\neditor-scheme = \"themes/islands-dark.scheme.json\"\n\n[[contributes.themes]]\npath = \"themes/islands-light.theme.json\"\neditor-scheme = \"themes/islands-light.scheme.json\"\n\n[[contributes.themes]]\npath = \"themes/islands-darcula.theme.json\"\neditor-scheme = \"themes/islands-darcula.scheme.json\"\n\n[[contributes.themes]]\npath = \"themes/high-contrast.theme.json\"\neditor-scheme = \"themes/high-contrast.scheme.json\"\n\n[[contributes.themes]]\npath = \"themes/dark.theme.json\"\neditor-scheme = \"themes/dark.scheme.json\"\n\n[[contributes.themes]]\npath = \"themes/light.theme.json\"\neditor-scheme = \"themes/light.scheme.json\"\n\n[[contributes.themes]]\npath = \"themes/light-with-light-header.theme.json\"\neditor-scheme = \"themes/light.scheme.json\"\n\n[[contributes.themes]]\npath = \"themes/darcula.theme.json\"\neditor-scheme = \"themes/darcula.scheme.json\"\n\n[[contributes.themes]]\npath = \"themes/vscode-dark.theme.json\"\neditor-scheme = \"themes/vscode-dark.scheme.json\"\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/tige-themes-v1.1.0/theme-vscode-dark-inspired-1.1.0.zip",
+      "sha256": "828f70db0aa890828b09293024943c5e9fdcc3f35798d98c1a13efe038b0edfe"
     }
   ]
 }

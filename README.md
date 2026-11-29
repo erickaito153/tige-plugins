@@ -1,6 +1,6 @@
 # Tige plugins
 
-Install GitHub Copilot, Material Icons and VS Code Dark Inspired from **Settings → Plugins → Marketplace** in a Tige desktop build with online Marketplace support. Select a plugin and click **Install**. GitHub Copilot requires a trusted project and a GitHub account with Copilot access.
+Install GitHub Copilot, Material Icons and Tige Themes from **Settings → Plugins → Marketplace** in a Tige desktop build with online Marketplace support. Select a plugin and click **Install**. Tige Themes includes eight GoLand-inspired palettes and the original VS Code Dark Inspired theme. In builds with the status-bar theme picker, click the current theme at the bottom of the project window to switch. Existing VS Code Dark Inspired users can choose **Update** to get the entire pack. GitHub Copilot requires a trusted project and a GitHub account with Copilot access.
 
 The [catalog JSON](https://raw.githubusercontent.com/erickaito153/tige-plugins/main/docs/index.json) is the source published by GitHub Pages. Tige requests Pages first and uses this GitHub-hosted copy when Pages cannot serve the catalog over verified HTTPS. [GitHub Releases](https://github.com/erickaito153/tige-plugins/releases) hosts versioned plugin ZIPs. Each catalog entry includes the plugin manifest, the download URL and the SHA-256 of the ZIP. For older Tige builds, extract the ZIP and select its folder with **Install Plugin from Disk**.
 
@@ -12,7 +12,7 @@ Run the following from this repository using Python 3.11 or newer. Replace the e
 python3 package.py --tag catalog-v2 --assets /tmp/tige-plugin-zips \
   ../tige-ide/custom-plugins/github-copilot \
   ../tige-ide/custom-plugins/tige-material-icons \
-  ../tige-ide/custom-plugins/tige-vscode-dark
+  ../tige-ide/custom-plugins/tige-theme
 ```
 
 Publish the generated ZIPs on a release with the matching tag. Then publish the generated `docs/index.json` on `main` so readers can fetch every listed asset. GitHub Pages serves the `docs` folder. Keep earlier releases available for downloads by version.
