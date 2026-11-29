@@ -2,7 +2,7 @@
 
 Install GitHub Copilot, Material Icons and VS Code Dark Inspired from **Settings → Plugins → Marketplace** in a Tige desktop build with online Marketplace support. Select a plugin and click **Install**. GitHub Copilot requires a trusted project and a GitHub account with Copilot access.
 
-The [catalog](https://erickaito153.github.io/tige-plugins/index.json) is served by GitHub Pages. [GitHub Releases](https://github.com/erickaito153/tige-plugins/releases) hosts versioned plugin ZIPs. Each catalog entry includes the plugin manifest, the download URL and the SHA-256 of the ZIP. For older Tige builds, extract the ZIP and select its folder with **Install Plugin from Disk**.
+The [catalog JSON](https://raw.githubusercontent.com/erickaito153/tige-plugins/main/docs/index.json) is the source published by GitHub Pages. Tige requests Pages first and uses this GitHub-hosted copy when Pages cannot serve the catalog over verified HTTPS. [GitHub Releases](https://github.com/erickaito153/tige-plugins/releases) hosts versioned plugin ZIPs. Each catalog entry includes the plugin manifest, the download URL and the SHA-256 of the ZIP. For older Tige builds, extract the ZIP and select its folder with **Install Plugin from Disk**.
 
 ## Publishing a catalog revision
 
