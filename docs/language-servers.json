@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 1,
+  "plugins": [
+    {
+      "manifest": "id = \"tige-angular\"\nname = \"Angular\"\nversion = \"0.1.0\"\ndescription = \"Language support for Angular components and templates.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"angular-language-server\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-angular-0.1.0.zip",
+      "sha256": "1906afded803e537215f84d62f35b1a8489e913a71a3e4124cabdf8d1829ec20"
+    },
+    {
+      "manifest": "id = \"tige-c-family\"\nname = \"C and C++\"\nversion = \"0.1.0\"\ndescription = \"Language support for C, C++, Objective-C, and Objective-C++ with clangd.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"clangd\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-c-family-0.1.0.zip",
+      "sha256": "562f0a2b97d5ec5cb4aeb8278d4184d0f7cbfd7747e783935373c2a5210bd7c2"
+    },
+    {
+      "manifest": "id = \"tige-clojure\"\nname = \"Clojure\"\nversion = \"0.1.0\"\ndescription = \"Language support for Clojure with clojure-lsp.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"clojure-lsp\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-clojure-0.1.0.zip",
+      "sha256": "0fdd9ceafdaad8efa2dd493751c61e2b6540897fb59758ddf6dd9633a7538500"
+    },
+    {
+      "manifest": "id = \"tige-cmake\"\nname = \"CMake\"\nversion = \"0.1.0\"\ndescription = \"Language support for CMake projects.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"neocmakelsp\", \"cmake-language-server\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-cmake-0.1.0.zip",
+      "sha256": "e027a8d417850da37dc0f452383192bc45471b2f27b5e029b96545da63b833d1"
+    },
+    {
+      "manifest": "id = \"tige-csharp\"\nname = \"C#\"\nversion = \"0.1.0\"\ndescription = \"Language support for C# with csharp-ls.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"csharp-ls\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-csharp-0.1.0.zip",
+      "sha256": "bdc44a8e3584b9ba12a1a4da9246924758004216431fa26834e21a311cfdc63d"
+    },
+    {
+      "manifest": "id = \"tige-dart\"\nname = \"Dart\"\nversion = \"0.1.0\"\ndescription = \"Language support from the Dart SDK.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"dart\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-dart-0.1.0.zip",
+      "sha256": "8e9a46f3760c2d9a9070068573876466ce8162df318fc8caf80f356798f93279"
+    },
+    {
+      "manifest": "id = \"tige-dockerfile\"\nname = \"Dockerfile\"\nversion = \"0.1.0\"\ndescription = \"Language support for Dockerfiles.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"dockerfile-language-server\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-dockerfile-0.1.0.zip",
+      "sha256": "04e59dd65d1585487ab73237ea00588e3b25762998c5862d2b2ff816a8585c5f"
+    },
+    {
+      "manifest": "id = \"tige-elixir\"\nname = \"Elixir\"\nversion = \"0.1.0\"\ndescription = \"Language support for Elixir with ElixirLS.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"elixir-ls\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-elixir-0.1.0.zip",
+      "sha256": "1419c3641993af0fd45ef8912237122526631cefa8add82874713aeacd69d12c"
+    },
+    {
+      "manifest": "id = \"tige-erlang\"\nname = \"Erlang\"\nversion = \"0.1.0\"\ndescription = \"Language support for Erlang with Erlang Language Platform.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"elp\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-erlang-0.1.0.zip",
+      "sha256": "2b92fa7c7447f23f8040b67bf94261d24e3758ec3d63628db38f97dff7fd9cda"
+    },
+    {
+      "manifest": "id = \"tige-eslint\"\nname = \"ESLint\"\nversion = \"0.1.0\"\ndescription = \"ESLint diagnostics and quick fixes using your project's ESLint configuration.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"eslint\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-eslint-0.1.0.zip",
+      "sha256": "7b5ce6e8b80fac1713da248d36339114f89ec660290989b16ff4cfa76ac20708"
+    },
+    {
+      "manifest": "id = \"tige-fsharp\"\nname = \"F#\"\nversion = \"0.1.0\"\ndescription = \"Language support for F# with FsAutoComplete.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"fsautocomplete\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-fsharp-0.1.0.zip",
+      "sha256": "0d0ce1bf5c0db1a481a93b6a08e78f1abb726db1a40b9c843998e880e9d85ea8"
+    },
+    {
+      "manifest": "id = \"tige-gdscript\"\nname = \"GDScript\"\nversion = \"0.1.0\"\ndescription = \"Connects GDScript files to the language server in the Godot editor.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"godot\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-gdscript-0.1.0.zip",
+      "sha256": "dbcf47b60d2507f8427a3058aacf2ca47c1100a9c9e40c197d6fb6b0eb2647d0"
+    },
+    {
+      "manifest": "id = \"tige-graphql\"\nname = \"GraphQL\"\nversion = \"0.1.0\"\ndescription = \"Language support for GraphQL documents and schemas.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"graphql-lsp\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-graphql-0.1.0.zip",
+      "sha256": "35de3c2cec024d34642f6025d227664a745b096e6f1a327eb86d3e6a0909cf85"
+    },
+    {
+      "manifest": "id = \"tige-groovy\"\nname = \"Groovy\"\nversion = \"0.1.0\"\ndescription = \"Language support for Groovy.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"groovy-language-server\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-groovy-0.1.0.zip",
+      "sha256": "c57cb39610f8ab167cf9ce18cc7b120f771a1d4825b493d2a4b9432aaf90215b"
+    },
+    {
+      "manifest": "id = \"tige-haskell\"\nname = \"Haskell\"\nversion = \"0.1.0\"\ndescription = \"Language support from Haskell Language Server.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"haskell-language-server\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-haskell-0.1.0.zip",
+      "sha256": "b7872316fec15fc81cfa8764db1c8bb7576ea49d5d8b3e4ee584acf5cd6d8b4e"
+    },
+    {
+      "manifest": "id = \"tige-json\"\nname = \"JSON\"\nversion = \"0.1.0\"\ndescription = \"Language support for JSON and JSON with Comments.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"vscode-json-language-server\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-json-0.1.0.zip",
+      "sha256": "2b58ab40052db51a814a2b6328568191d78d6adadb250db6b92132659dfe6297"
+    },
+    {
+      "manifest": "id = \"tige-julia\"\nname = \"Julia\"\nversion = \"0.1.0\"\ndescription = \"Language support for Julia.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"julia-languageserver\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-julia-0.1.0.zip",
+      "sha256": "e20f1f133c2cb35a49ba165a8c21da8ae665057a5f26c523f468089aece159ac"
+    },
+    {
+      "manifest": "id = \"tige-kotlin\"\nname = \"Kotlin\"\nversion = \"0.1.0\"\ndescription = \"Language support for Kotlin projects.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"kotlin-lsp\", \"kotlin-language-server\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-kotlin-0.1.0.zip",
+      "sha256": "1fe20aa40a9cc7fe4122eae39f042f80dc867eb9acbcf3929d5be40ae353a24f"
+    },
+    {
+      "manifest": "id = \"tige-latex\"\nname = \"LaTeX\"\nversion = \"0.1.0\"\ndescription = \"Language support for LaTeX with TexLab.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"texlab\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-latex-0.1.0.zip",
+      "sha256": "f87b84fcb8788528a81707b20639ccf3679ba24a5a6385ec4c7eae0b9dc0aa1c"
+    },
+    {
+      "manifest": "id = \"tige-lua\"\nname = \"Lua\"\nversion = \"0.1.0\"\ndescription = \"Language support for Lua.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"lua-language-server\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-lua-0.1.0.zip",
+      "sha256": "3cf85acd9eb637c4f3925fedcb03f93ad9e54e66fe608e3967a86d37be6dedf0"
+    },
+    {
+      "manifest": "id = \"tige-markdown\"\nname = \"Markdown\"\nversion = \"0.1.0\"\ndescription = \"Language support for Markdown with Marksman.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"marksman\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-markdown-0.1.0.zip",
+      "sha256": "691ce294b03988d3cb2624028181e52d4a4744ad5ce4e84e3e037700ed11ddc6"
+    },
+    {
+      "manifest": "id = \"tige-nix\"\nname = \"Nix\"\nversion = \"0.1.0\"\ndescription = \"Language support for Nix with nil or nixd.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"nil\", \"nixd\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-nix-0.1.0.zip",
+      "sha256": "4475ff0cb5432c42656a03fc911dffe5b35af97e8df439f56587913419d2aa01"
+    },
+    {
+      "manifest": "id = \"tige-ocaml\"\nname = \"OCaml\"\nversion = \"0.1.0\"\ndescription = \"Language support for OCaml implementation and interface files.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"ocamllsp\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-ocaml-0.1.0.zip",
+      "sha256": "003032052ea50c103b917a680704750269502f6027530945e7c94de52bcb1968"
+    },
+    {
+      "manifest": "id = \"tige-perl\"\nname = \"Perl\"\nversion = \"0.1.0\"\ndescription = \"Language support for Perl with Perl Navigator.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"perlnavigator\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-perl-0.1.0.zip",
+      "sha256": "52edad74a85fa492d644ffe1799016e985f3e103cab9d4d3de0c05804063fb31"
+    },
+    {
+      "manifest": "id = \"tige-powershell\"\nname = \"PowerShell\"\nversion = \"0.1.0\"\ndescription = \"Language support from PowerShell Editor Services.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"powershell-editor-services\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-powershell-0.1.0.zip",
+      "sha256": "3a5a815b070a81e83fa4859d81b39ed68a1466e675fe1cfe9390262bfa5d16fa"
+    },
+    {
+      "manifest": "id = \"tige-protobuf\"\nname = \"Protocol Buffers\"\nversion = \"0.1.0\"\ndescription = \"Language support for Protocol Buffers with Buf.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"buf\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-protobuf-0.1.0.zip",
+      "sha256": "d249174892fd73f8a4d72b1df93c30c137cfd6fe6aa7547ab26050280e5f48c8"
+    },
+    {
+      "manifest": "id = \"tige-r\"\nname = \"R\"\nversion = \"0.1.0\"\ndescription = \"Language support for R.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"r-languageserver\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-r-0.1.0.zip",
+      "sha256": "632f69966053035c5861a0911127e836922fa74d79bed3d0f243ba035a759705"
+    },
+    {
+      "manifest": "id = \"tige-scala\"\nname = \"Scala\"\nversion = \"0.1.0\"\ndescription = \"Language support for Scala with Metals.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"metals\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-scala-0.1.0.zip",
+      "sha256": "64e9019992b84b63bbc3cd3a70a45230987bc96fd2f2ac83565567870da6be00"
+    },
+    {
+      "manifest": "id = \"tige-shell\"\nname = \"Shell Script\"\nversion = \"0.1.0\"\ndescription = \"Language support for shell scripts with Bash Language Server.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"bash-language-server\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-shell-0.1.0.zip",
+      "sha256": "8386469719a49619c5b5cd200abc315efba80fb87a5e3bfa218b17da14218066"
+    },
+    {
+      "manifest": "id = \"tige-sql\"\nname = \"SQL\"\nversion = \"0.1.0\"\ndescription = \"Language support for SQL with sqls.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"sqls\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-sql-0.1.0.zip",
+      "sha256": "1726c1317d667e182e7e072d27101ad3e383ea22aa01675c94271786814e2731"
+    },
+    {
+      "manifest": "id = \"tige-svelte\"\nname = \"Svelte\"\nversion = \"0.1.0\"\ndescription = \"Language support for Svelte components.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"svelte-language-server\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-svelte-0.1.0.zip",
+      "sha256": "31e15eaab14b844c92672e815f41188143254c290646df57a1046d5a3622ebdd"
+    },
+    {
+      "manifest": "id = \"tige-swift\"\nname = \"Swift\"\nversion = \"0.1.0\"\ndescription = \"Language support for Swift with SourceKit-LSP.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"sourcekit-lsp\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-swift-0.1.0.zip",
+      "sha256": "a9d5ba6224bc5b3718a294c675efc22ca962bec42890d9b2d42bd308eb5b5343"
+    },
+    {
+      "manifest": "id = \"tige-tailwindcss\"\nname = \"Tailwind CSS\"\nversion = \"0.1.0\"\ndescription = \"Class name completion, previews, and diagnostics in projects that use Tailwind CSS.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"tailwindcss-language-server\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-tailwindcss-0.1.0.zip",
+      "sha256": "d017ec559b456e6a614e1b71a3d3ab5999ce6e90a2bd6f6438750c852df99217"
+    },
+    {
+      "manifest": "id = \"tige-terraform\"\nname = \"Terraform\"\nversion = \"0.1.0\"\ndescription = \"Language support for Terraform and Terraform variable files.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"terraform-ls\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-terraform-0.1.0.zip",
+      "sha256": "30df80eeee2dfcd2c60c4d1a021d8dc8fe4dd6437596f038f32f1ac4548cf13c"
+    },
+    {
+      "manifest": "id = \"tige-toml\"\nname = \"TOML\"\nversion = \"0.1.0\"\ndescription = \"Language support for TOML with Taplo.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"taplo\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-toml-0.1.0.zip",
+      "sha256": "2286b2ccbcd1f0948f9b434679e620cb895ef39bcc1d74684b3832b9b1f2f537"
+    },
+    {
+      "manifest": "id = \"tige-vue\"\nname = \"Vue\"\nversion = \"0.1.0\"\ndescription = \"Language support for Vue components.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"vue-language-server\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-vue-0.1.0.zip",
+      "sha256": "41a6e39bbf8bb3b64b6a37e6792246b33b3936b000c8eaaf8015c84fd9aca6ea"
+    },
+    {
+      "manifest": "id = \"tige-xml\"\nname = \"XML\"\nversion = \"0.1.0\"\ndescription = \"Language support for XML with LemMinX.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"lemminx\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-xml-0.1.0.zip",
+      "sha256": "e62258ad0ad0ff51f10de90918d02399a687673c477f900dff7efb2b00c88cb3"
+    },
+    {
+      "manifest": "id = \"tige-yaml\"\nname = \"YAML\"\nversion = \"0.1.0\"\ndescription = \"Language support for YAML.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"yaml-language-server\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-yaml-0.1.0.zip",
+      "sha256": "0b9bd57ef0651d6a8bc3c93a159610cd9d036020768de00cffb0cca44423921b"
+    },
+    {
+      "manifest": "id = \"tige-zig\"\nname = \"Zig\"\nversion = \"0.1.0\"\ndescription = \"Language support for Zig with ZLS.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"zls\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-zig-0.1.0.zip",
+      "sha256": "c0236ee4dc6c4b2c2d3f90d9172d2b316c09cf6aa24e3af3ae4209ebeefdd4f8"
+    }
+  ]
+}
