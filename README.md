@@ -21,4 +21,4 @@ Publish the generated ZIPs on a release with the matching tag. Then publish the 
 
 For a language server catalog revision, run the packager in a temporary checkout with only the optional language server sources. Use its generated `docs/index.json` as `docs/language-servers.json` and keep the general catalog in `docs/index.json`. Include the project’s `LICENSE` and `NOTICE` with each source package before packaging.
 
-Each package includes its distribution notices.
+Each package includes its distribution notices. A root `icon.svg` is included in the ZIP and shown in the catalog preview.

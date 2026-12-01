@@ -2,199 +2,238 @@
   "schemaVersion": 1,
   "plugins": [
     {
-      "manifest": "id = \"tige-angular\"\nname = \"Angular\"\nversion = \"0.1.0\"\ndescription = \"Language support for Angular components and templates.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"angular-language-server\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-angular-0.1.0.zip",
-      "sha256": "1906afded803e537215f84d62f35b1a8489e913a71a3e4124cabdf8d1829ec20"
+      "manifest": "id = \"tige-angular\"\nname = \"Angular\"\nversion = \"0.1.1\"\ndescription = \"Language support for Angular components and templates.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"angular-language-server\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-angular-0.1.1.zip",
+      "sha256": "9750f6f4b8f8792716b9461ada9ebce1105a0b4157b9f34be407aef03c5143e3",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>Angular</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#432931\"/>\n      <stop offset=\"1\" stop-color=\"#2D2028\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#7B4853\"/>\n  <path d=\"m32 12 17 8-3.5 24L32 52l-13.5-8L15 20Z\" fill=\"#FA8992\" fill-opacity=\".19\" stroke=\"#FA8992\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n  <path d=\"m23.5 41 8.5-19 8.5 19m-14.7-5.5h12.4\" fill=\"none\" stroke=\"#FFD1C2\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-c-family\"\nname = \"C and C++\"\nversion = \"0.1.0\"\ndescription = \"Language support for C, C++, Objective-C, and Objective-C++ with clangd.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"clangd\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-c-family-0.1.0.zip",
-      "sha256": "562f0a2b97d5ec5cb4aeb8278d4184d0f7cbfd7747e783935373c2a5210bd7c2"
+      "manifest": "id = \"tige-c-family\"\nname = \"C and C++\"\nversion = \"0.1.1\"\ndescription = \"Language support for C, C++, Objective-C, and Objective-C++ with clangd.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"clangd\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-c-family-0.1.1.zip",
+      "sha256": "4f11aa25211b4ecd5f47fcb42d414ba6388ae9f0f481b867fa37608d58a6e1a8",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>C and C++</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#233956\"/>\n      <stop offset=\"1\" stop-color=\"#17243C\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#415A7D\"/>\n  <path d=\"M35 22a12 12 0 1 0 0 20\" fill=\"none\" stroke=\"#98C6FF\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n  <path d=\"M37 32h8m-4-4v8m6-4h8m-4-4v8\" fill=\"none\" stroke=\"#D9EAFF\" stroke-width=\"2.2\" stroke-linecap=\"round\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-clojure\"\nname = \"Clojure\"\nversion = \"0.1.0\"\ndescription = \"Language support for Clojure with clojure-lsp.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"clojure-lsp\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-clojure-0.1.0.zip",
-      "sha256": "0fdd9ceafdaad8efa2dd493751c61e2b6540897fb59758ddf6dd9633a7538500"
+      "manifest": "id = \"tige-clojure\"\nname = \"Clojure\"\nversion = \"0.1.1\"\ndescription = \"Language support for Clojure with clojure-lsp.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"clojure-lsp\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-clojure-0.1.1.zip",
+      "sha256": "fac296c73e5db244c56b89cd8c965ef84abe55bed797b78681120f364206828d",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>Clojure</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#263E34\"/>\n      <stop offset=\"1\" stop-color=\"#192B26\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#466451\"/>\n  <path d=\"M46 39a16 16 0 1 1-12-23M18 25a16 16 0 1 1 12 23\" fill=\"none\" stroke=\"#A6E3A4\" stroke-width=\"3.5\" stroke-linecap=\"round\"/>\n  <path d=\"m26 23 5 2 8 15m-9-12-5 12\" fill=\"none\" stroke=\"#E3F6CA\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-cmake\"\nname = \"CMake\"\nversion = \"0.1.0\"\ndescription = \"Language support for CMake projects.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"neocmakelsp\", \"cmake-language-server\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-cmake-0.1.0.zip",
-      "sha256": "e027a8d417850da37dc0f452383192bc45471b2f27b5e029b96545da63b833d1"
+      "manifest": "id = \"tige-cmake\"\nname = \"CMake\"\nversion = \"0.1.1\"\ndescription = \"Language support for CMake projects.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"neocmakelsp\", \"cmake-language-server\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-cmake-0.1.1.zip",
+      "sha256": "bb2a195d476917063f8ad6bf509ea31f248faf5f3872295d5f78c9c5ae937258",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>CMake</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#2A3746\"/>\n      <stop offset=\"1\" stop-color=\"#1C2938\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#4D6477\"/>\n  <path d=\"m31.5 13 1 21-18 12Z\" fill=\"#87C2EF\"/>\n  <path d=\"m35 16 14.5 29-14.5-9.5Z\" fill=\"#F48E98\"/>\n  <path d=\"m32 38 17.5 11h-35Z\" fill=\"#9AD5B4\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-csharp\"\nname = \"C#\"\nversion = \"0.1.0\"\ndescription = \"Language support for C# with csharp-ls.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"csharp-ls\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-csharp-0.1.0.zip",
-      "sha256": "bdc44a8e3584b9ba12a1a4da9246924758004216431fa26834e21a311cfdc63d"
+      "manifest": "id = \"tige-csharp\"\nname = \"C#\"\nversion = \"0.1.1\"\ndescription = \"Language support for C# with csharp-ls.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"csharp-ls\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-csharp-0.1.1.zip",
+      "sha256": "50409657320b9ad4e66c8ab16998e79fec3add5aab59592c645e96327a345e6c",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>C#</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#372B4F\"/>\n      <stop offset=\"1\" stop-color=\"#222036\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#5B4B75\"/>\n  <path d=\"M33 22a12 12 0 1 0 0 20\" fill=\"none\" stroke=\"#C8ABF8\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n  <path d=\"M35 29h15m-16 7h15m-8-12-3 17m10-17-3 17\" fill=\"none\" stroke=\"#EEDFFF\" stroke-width=\"2.6\" stroke-linecap=\"round\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-dart\"\nname = \"Dart\"\nversion = \"0.1.0\"\ndescription = \"Language support from the Dart SDK.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"dart\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-dart-0.1.0.zip",
-      "sha256": "8e9a46f3760c2d9a9070068573876466ce8162df318fc8caf80f356798f93279"
+      "manifest": "id = \"tige-dart\"\nname = \"Dart\"\nversion = \"0.1.1\"\ndescription = \"Language support from the Dart SDK.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"dart\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-dart-0.1.1.zip",
+      "sha256": "5e5df7f26f44172a1526bb52b1e1e6c41c87f477a440b3fe00cca8f1ea17604f",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>Dart</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#173747\"/>\n      <stop offset=\"1\" stop-color=\"#10232E\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#345C71\"/>\n  <path d=\"m29 13 18 9 5 17-12 13-18-6-10-16Z\" fill=\"#81DCEC\"/>\n  <path d=\"m29 13 4 14 19 12-5-17Z\" fill=\"#D9F7FA\" fill-opacity=\".72\"/>\n  <path d=\"m12 30 21-3 7 25-18-6Z\" fill=\"#43A7CB\"/>\n  <path d=\"m33 27 19 12-12 13Z\" fill=\"#D9F7FA\" fill-opacity=\".5\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-dockerfile\"\nname = \"Dockerfile\"\nversion = \"0.1.0\"\ndescription = \"Language support for Dockerfiles.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"dockerfile-language-server\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-dockerfile-0.1.0.zip",
-      "sha256": "04e59dd65d1585487ab73237ea00588e3b25762998c5862d2b2ff816a8585c5f"
+      "manifest": "id = \"tige-dockerfile\"\nname = \"Dockerfile\"\nversion = \"0.1.1\"\ndescription = \"Language support for Dockerfiles.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"dockerfile-language-server\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-dockerfile-0.1.1.zip",
+      "sha256": "6bc594519bfaf1b1c48a4371e18dfc6f42d18edccccecb0be831d9d562759f40",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>Dockerfile</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#233956\"/>\n      <stop offset=\"1\" stop-color=\"#17243C\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#415A7D\"/>\n  <path d=\"M14 35h36l-4 9a7 7 0 0 1-6 4H25a10 10 0 0 1-9-6Z\" fill=\"#98C6FF\"/>\n  <path d=\"M19 27h7v6h-7Zm9 0h7v6h-7Zm9 0h7v6h-7Zm-9-8h7v6h-7Z\" fill=\"#D9EAFF\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-elixir\"\nname = \"Elixir\"\nversion = \"0.1.0\"\ndescription = \"Language support for Elixir with ElixirLS.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"elixir-ls\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-elixir-0.1.0.zip",
-      "sha256": "1419c3641993af0fd45ef8912237122526631cefa8add82874713aeacd69d12c"
+      "manifest": "id = \"tige-elixir\"\nname = \"Elixir\"\nversion = \"0.1.1\"\ndescription = \"Language support for Elixir with ElixirLS.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"elixir-ls\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-elixir-0.1.1.zip",
+      "sha256": "926f24774d5bedc191bec72861277e30b26732f44499b1f833f8ca1f4ef34377",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>Elixir</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#342753\"/>\n      <stop offset=\"1\" stop-color=\"#201634\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#574481\"/>\n  <path d=\"M36 12c-1 9 4 13 7 19 5 10 0 20-10 21-9 1-16-5-16-13 0-10 8-18 19-27Z\" fill=\"#B6A3FF\"/>\n  <path d=\"M33 21c-3 6-2 10 2 15 3 5 2 9-2 13-7 0-11-4-11-10 0-7 5-13 11-18Z\" fill=\"#E4DBFF\" fill-opacity=\".65\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-erlang\"\nname = \"Erlang\"\nversion = \"0.1.0\"\ndescription = \"Language support for Erlang with Erlang Language Platform.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"elp\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-erlang-0.1.0.zip",
-      "sha256": "2b92fa7c7447f23f8040b67bf94261d24e3758ec3d63628db38f97dff7fd9cda"
+      "manifest": "id = \"tige-erlang\"\nname = \"Erlang\"\nversion = \"0.1.1\"\ndescription = \"Language support for Erlang with Erlang Language Platform.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"elp\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-erlang-0.1.1.zip",
+      "sha256": "093e2912a8d74c455476fca9183432023d488a15b61345ec11e06d3aa2f2dc61",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>Erlang</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#432931\"/>\n      <stop offset=\"1\" stop-color=\"#2D2028\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#7B4853\"/>\n  <path d=\"M46 20H25l-5 24h22m-20-12h18\" fill=\"none\" stroke=\"#FA8992\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <path d=\"M11 29h8m26 9h8\" fill=\"none\" stroke=\"#FFD1C2\" stroke-width=\"2.4\" stroke-linecap=\"round\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-eslint\"\nname = \"ESLint\"\nversion = \"0.1.0\"\ndescription = \"ESLint diagnostics and quick fixes using your project's ESLint configuration.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"eslint\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-eslint-0.1.0.zip",
-      "sha256": "7b5ce6e8b80fac1713da248d36339114f89ec660290989b16ff4cfa76ac20708"
+      "manifest": "id = \"tige-eslint\"\nname = \"ESLint\"\nversion = \"0.1.1\"\ndescription = \"ESLint diagnostics and quick fixes using your project's ESLint configuration.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"eslint\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-eslint-0.1.1.zip",
+      "sha256": "76e76fc744e205b85c92893f2f393ca2db0efcac7c823f3c576c62d0e11c41dc",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>ESLint</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#302652\"/>\n      <stop offset=\"1\" stop-color=\"#18132E\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#524380\"/>\n  <path d=\"m32 12 17 10v20L32 52 15 42V22Z\" fill=\"none\" stroke=\"#B6A4FF\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/>\n  <path d=\"m24 32 5.5 5.5L41 25.5\" fill=\"none\" stroke=\"#E0D6FF\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-fsharp\"\nname = \"F#\"\nversion = \"0.1.0\"\ndescription = \"Language support for F# with FsAutoComplete.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"fsautocomplete\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-fsharp-0.1.0.zip",
-      "sha256": "0d0ce1bf5c0db1a481a93b6a08e78f1abb726db1a40b9c843998e880e9d85ea8"
+      "manifest": "id = \"tige-fsharp\"\nname = \"F#\"\nversion = \"0.1.1\"\ndescription = \"Language support for F# with FsAutoComplete.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"fsautocomplete\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-fsharp-0.1.1.zip",
+      "sha256": "c2f04da729d97f44baa45624cc9b8e64b4ddefed3c6b4f3b87de88cc98dc8971",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>F#</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#173747\"/>\n      <stop offset=\"1\" stop-color=\"#10232E\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#345C71\"/>\n  <path d=\"m30 15-17 17 17 17m3-26-9 9 9 9\" fill=\"none\" stroke=\"#81DCEC\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <path d=\"M38 29h12m-13 7h12m-6-12-3 17m8-17-3 17\" fill=\"none\" stroke=\"#D9F7FA\" stroke-width=\"2.1\" stroke-linecap=\"round\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-gdscript\"\nname = \"GDScript\"\nversion = \"0.1.0\"\ndescription = \"Connects GDScript files to the language server in the Godot editor.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"godot\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-gdscript-0.1.0.zip",
-      "sha256": "dbcf47b60d2507f8427a3058aacf2ca47c1100a9c9e40c197d6fb6b0eb2647d0"
+      "manifest": "id = \"tige-gdscript\"\nname = \"GDScript\"\nversion = \"0.1.1\"\ndescription = \"Connects GDScript files to the language server in the Godot editor.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"godot\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-gdscript-0.1.1.zip",
+      "sha256": "25174e7846450794dbb342dcb4ad7e0290b7ecb14a95dc0498c9c047bb297ac8",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>GDScript</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#233956\"/>\n      <stop offset=\"1\" stop-color=\"#17243C\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#415A7D\"/>\n  <path d=\"M15 28l-2-7 6 1 4-5 5 3h8l5-3 4 5 6-1-2 7v12c0 6-7 9-17 9s-17-3-17-9Z\" fill=\"#98C6FF\"/>\n  <circle cx=\"24.5\" cy=\"34\" r=\"3\" fill=\"#253A53\"/>\n  <circle cx=\"39.5\" cy=\"34\" r=\"3\" fill=\"#253A53\"/>\n  <path d=\"M29 41h6\" fill=\"none\" stroke=\"#D9EAFF\" stroke-width=\"2.4\" stroke-linecap=\"round\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-graphql\"\nname = \"GraphQL\"\nversion = \"0.1.0\"\ndescription = \"Language support for GraphQL documents and schemas.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"graphql-lsp\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-graphql-0.1.0.zip",
-      "sha256": "35de3c2cec024d34642f6025d227664a745b096e6f1a327eb86d3e6a0909cf85"
+      "manifest": "id = \"tige-graphql\"\nname = \"GraphQL\"\nversion = \"0.1.1\"\ndescription = \"Language support for GraphQL documents and schemas.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"graphql-lsp\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-graphql-0.1.1.zip",
+      "sha256": "dd9f2c6a30817d1d48e0be29378327f5dbcad05448722d945e851527d78f8487",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>GraphQL</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#432D3C\"/>\n      <stop offset=\"1\" stop-color=\"#2F202C\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#6D495F\"/>\n  <path d=\"m32 14 15.5 9v18L32 50l-15.5-9V23Zm0 0L16.5 41h31Z\" fill=\"none\" stroke=\"#F2A5B9\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/>\n  <path d=\"m32 14 15.5 27M32 50l-15.5-27h31Z\" fill=\"none\" stroke=\"#F2A5B9\" stroke-width=\"1.5\"/>\n  <circle cx=\"32\" cy=\"14\" r=\"3\" fill=\"#FFD8C6\"/>\n  <circle cx=\"47.5\" cy=\"41\" r=\"3\" fill=\"#FFD8C6\"/>\n  <circle cx=\"16.5\" cy=\"41\" r=\"3\" fill=\"#FFD8C6\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-groovy\"\nname = \"Groovy\"\nversion = \"0.1.0\"\ndescription = \"Language support for Groovy.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"groovy-language-server\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-groovy-0.1.0.zip",
-      "sha256": "c57cb39610f8ab167cf9ce18cc7b120f771a1d4825b493d2a4b9432aaf90215b"
+      "manifest": "id = \"tige-groovy\"\nname = \"Groovy\"\nversion = \"0.1.1\"\ndescription = \"Language support for Groovy.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"groovy-language-server\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-groovy-0.1.1.zip",
+      "sha256": "a944aeed56779a4fa3bf7833a425665c8718c79eaab12bf775977e2bc57070e6",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>Groovy</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#173747\"/>\n      <stop offset=\"1\" stop-color=\"#10232E\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#345C71\"/>\n  <path d=\"m41 15-1 12 11 5-12 4-2 13-7-11-12 1 8-9-4-11 11 6Z\" fill=\"#81DCEC\"/>\n  <path d=\"M16 28h6m-10 7h6m0 10h8\" fill=\"none\" stroke=\"#D9F7FA\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-opacity=\".72\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-haskell\"\nname = \"Haskell\"\nversion = \"0.1.0\"\ndescription = \"Language support from Haskell Language Server.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"haskell-language-server\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-haskell-0.1.0.zip",
-      "sha256": "b7872316fec15fc81cfa8764db1c8bb7576ea49d5d8b3e4ee584acf5cd6d8b4e"
+      "manifest": "id = \"tige-haskell\"\nname = \"Haskell\"\nversion = \"0.1.1\"\ndescription = \"Language support from Haskell Language Server.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"haskell-language-server\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-haskell-0.1.1.zip",
+      "sha256": "22ee9634020a006482855a34119bd7b2ab9be41eea0999c4f752912d50f4245f",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>Haskell</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#372B4F\"/>\n      <stop offset=\"1\" stop-color=\"#222036\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#5B4B75\"/>\n  <path d=\"m15 20 10 12-10 12m10-24 20 24m-10-12-10 12\" fill=\"none\" stroke=\"#C8ABF8\" stroke-width=\"3.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <path d=\"M39 26h10m-5 7h8\" fill=\"none\" stroke=\"#EEDFFF\" stroke-width=\"2.8\" stroke-linecap=\"round\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-json\"\nname = \"JSON\"\nversion = \"0.1.0\"\ndescription = \"Language support for JSON and JSON with Comments.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"vscode-json-language-server\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-json-0.1.0.zip",
-      "sha256": "2b58ab40052db51a814a2b6328568191d78d6adadb250db6b92132659dfe6297"
+      "manifest": "id = \"tige-json\"\nname = \"JSON\"\nversion = \"0.1.1\"\ndescription = \"Language support for JSON and JSON with Comments.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"vscode-json-language-server\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-json-0.1.1.zip",
+      "sha256": "42fc67b710b4a588b5256fc134bccc5b0231b33e62fef72522ff0307d6512ea3",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>JSON</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#45362A\"/>\n      <stop offset=\"1\" stop-color=\"#302820\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#715743\"/>\n  <path d=\"M27 18h-3c-3 0-4 2-4 5v4c0 3-2 5-5 5 3 0 5 2 5 5v4c0 3 1 5 4 5h3m10-28h3c3 0 4 2 4 5v4c0 3 2 5 5 5-3 0-5 2-5 5v4c0 3-1 5-4 5h-3\" fill=\"none\" stroke=\"#F4C276\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <circle cx=\"32\" cy=\"32\" r=\"2.6\" fill=\"#FFE5AA\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-julia\"\nname = \"Julia\"\nversion = \"0.1.0\"\ndescription = \"Language support for Julia.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"julia-languageserver\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-julia-0.1.0.zip",
-      "sha256": "e20f1f133c2cb35a49ba165a8c21da8ae665057a5f26c523f468089aece159ac"
+      "manifest": "id = \"tige-julia\"\nname = \"Julia\"\nversion = \"0.1.1\"\ndescription = \"Language support for Julia.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"julia-languageserver\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-julia-0.1.1.zip",
+      "sha256": "d928ad68b1be98b4359bc4a1e68bdcac16fd84ddb05fa05c0e23b7c692c781fc",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>Julia</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#2A3746\"/>\n      <stop offset=\"1\" stop-color=\"#1C2938\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#4D6477\"/>\n  <circle cx=\"32\" cy=\"23\" r=\"8\" fill=\"#A6D7A3\"/>\n  <circle cx=\"23\" cy=\"38.5\" r=\"8\" fill=\"#EB9DAB\"/>\n  <circle cx=\"41\" cy=\"38.5\" r=\"8\" fill=\"#B4A0F0\"/>\n  <circle cx=\"32\" cy=\"23\" r=\"2.3\" fill=\"#DDF4D7\"/>\n  <circle cx=\"23\" cy=\"38.5\" r=\"2.3\" fill=\"#FCE0E4\"/>\n  <circle cx=\"41\" cy=\"38.5\" r=\"2.3\" fill=\"#E9E0FB\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-kotlin\"\nname = \"Kotlin\"\nversion = \"0.1.0\"\ndescription = \"Language support for Kotlin projects.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"kotlin-lsp\", \"kotlin-language-server\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-kotlin-0.1.0.zip",
-      "sha256": "1fe20aa40a9cc7fe4122eae39f042f80dc867eb9acbcf3929d5be40ae353a24f"
+      "manifest": "id = \"tige-kotlin\"\nname = \"Kotlin\"\nversion = \"0.1.1\"\ndescription = \"Language support for Kotlin projects.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"kotlin-lsp\", \"kotlin-language-server\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-kotlin-0.1.1.zip",
+      "sha256": "12e8d49e467e14f04ee01036bc418148069160ed233a8bcdbd6654fe1b901b59",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>Kotlin</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#342753\"/>\n      <stop offset=\"1\" stop-color=\"#201634\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#574481\"/>\n  <path d=\"M17 17h15L17 32Zm0 17 16-17h15L33 33 48 48H17Z\" fill=\"#B6A3FF\"/>\n  <path d=\"M17 17h15L17 32Zm0 17 16-17h15L33 33 17 48Z\" fill=\"#F5A493\"/>\n  <path d=\"m33 33 15 15H17Z\" fill=\"#E4DBFF\" fill-opacity=\".36\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-latex\"\nname = \"LaTeX\"\nversion = \"0.1.0\"\ndescription = \"Language support for LaTeX with TexLab.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"texlab\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-latex-0.1.0.zip",
-      "sha256": "f87b84fcb8788528a81707b20639ccf3679ba24a5a6385ec4c7eae0b9dc0aa1c"
+      "manifest": "id = \"tige-latex\"\nname = \"LaTeX\"\nversion = \"0.1.1\"\ndescription = \"Language support for LaTeX with TexLab.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"texlab\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-latex-0.1.1.zip",
+      "sha256": "d70830371e89499bafbf23f99d6fd57aeca6d12ed88f718521a4c5069cef6827",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>LaTeX</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#1D3B38\"/>\n      <stop offset=\"1\" stop-color=\"#122A29\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#3B635A\"/>\n  <path d=\"M14 22h19m-9.5 0v21M32 28l14 15m0-15L32 43\" fill=\"none\" stroke=\"#8FE6D0\" stroke-width=\"3.5\" stroke-linecap=\"round\"/>\n  <path d=\"M18 43h11m11-16h8\" fill=\"none\" stroke=\"#D7FFF4\" stroke-width=\"2.4\" stroke-linecap=\"round\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-lua\"\nname = \"Lua\"\nversion = \"0.1.0\"\ndescription = \"Language support for Lua.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"lua-language-server\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-lua-0.1.0.zip",
-      "sha256": "3cf85acd9eb637c4f3925fedcb03f93ad9e54e66fe608e3967a86d37be6dedf0"
+      "manifest": "id = \"tige-lua\"\nname = \"Lua\"\nversion = \"0.1.1\"\ndescription = \"Language support for Lua.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"lua-language-server\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-lua-0.1.1.zip",
+      "sha256": "e32e1347d66c7423779db1687928dcd0b0f8d52a7b31ca15e3177983c247dca0",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>Lua</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#233956\"/>\n      <stop offset=\"1\" stop-color=\"#17243C\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#415A7D\"/>\n  <circle cx=\"29.5\" cy=\"35\" r=\"12.5\" fill=\"#98C6FF\"/>\n  <path d=\"M43 38c-4 8-14 13-23 10-8-3-9-10-3-17m9-8c8-3 14-2 18 3\" fill=\"none\" stroke=\"#D9EAFF\" stroke-width=\"2.4\" stroke-linecap=\"round\"/>\n  <circle cx=\"45\" cy=\"18.5\" r=\"4.8\" fill=\"#D9EAFF\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-markdown\"\nname = \"Markdown\"\nversion = \"0.1.0\"\ndescription = \"Language support for Markdown with Marksman.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"marksman\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-markdown-0.1.0.zip",
-      "sha256": "691ce294b03988d3cb2624028181e52d4a4744ad5ce4e84e3e037700ed11ddc6"
+      "manifest": "id = \"tige-markdown\"\nname = \"Markdown\"\nversion = \"0.1.1\"\ndescription = \"Language support for Markdown with Marksman.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"marksman\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-markdown-0.1.1.zip",
+      "sha256": "080835af5c0c4f8fe8652efd9d52aff73fdc9967662954352c5008ed7db74b65",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>Markdown</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#2A3746\"/>\n      <stop offset=\"1\" stop-color=\"#1C2938\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#4D6477\"/>\n  <rect x=\"12.5\" y=\"20\" width=\"39\" height=\"24\" rx=\"4\" fill=\"none\" stroke=\"#B7D4E8\" stroke-width=\"2.6\"/>\n  <path d=\"M18 38V27l5.5 6 5.5-6v11m13-11v11m-4-4 4 4 4-4\" fill=\"none\" stroke=\"#E8F7FF\" stroke-width=\"2.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-nix\"\nname = \"Nix\"\nversion = \"0.1.0\"\ndescription = \"Language support for Nix with nil or nixd.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"nil\", \"nixd\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-nix-0.1.0.zip",
-      "sha256": "4475ff0cb5432c42656a03fc911dffe5b35af97e8df439f56587913419d2aa01"
+      "manifest": "id = \"tige-nix\"\nname = \"Nix\"\nversion = \"0.1.1\"\ndescription = \"Language support for Nix with nil or nixd.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"nil\", \"nixd\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-nix-0.1.1.zip",
+      "sha256": "07b0e2aafca9b18765e35dcd6af438948fd787544a9f242e567b5128169f51d8",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>Nix</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#233956\"/>\n      <stop offset=\"1\" stop-color=\"#17243C\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#415A7D\"/>\n  <path d=\"M32 14v36M16.4 23l31.2 18m0-18L16.4 41m10.6-24 5 5 5-5m-10 30 5-5 5 5m-18.7-19 6.9-1.8-1.8-6.8m22.2 28.2-1.8-6.8 6.9-1.8m-26.6 8.6 1.8-6.8-6.9-1.8m22.4-19.6-1.8 6.8 6.9 1.8\" fill=\"none\" stroke=\"#98C6FF\" stroke-width=\"2.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <circle cx=\"32\" cy=\"32\" r=\"3\" fill=\"#D9EAFF\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-ocaml\"\nname = \"OCaml\"\nversion = \"0.1.0\"\ndescription = \"Language support for OCaml implementation and interface files.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"ocamllsp\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-ocaml-0.1.0.zip",
-      "sha256": "003032052ea50c103b917a680704750269502f6027530945e7c94de52bcb1968"
+      "manifest": "id = \"tige-ocaml\"\nname = \"OCaml\"\nversion = \"0.1.1\"\ndescription = \"Language support for OCaml implementation and interface files.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"ocamllsp\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-ocaml-0.1.1.zip",
+      "sha256": "de00857e8dfdc4d5f47768085de60091364caa8a892e62acc00f7338166c45e1",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>OCaml</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#45362A\"/>\n      <stop offset=\"1\" stop-color=\"#302820\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#715743\"/>\n  <path d=\"M13 41 23 26l7 7 7-13 10 10 5 11H13Z\" fill=\"#F4C276\"/>\n  <path d=\"m23 26 7 7 7-13 3 21H13Z\" fill=\"#FFE5AA\" fill-opacity=\".63\"/>\n  <path d=\"M19 47h27\" fill=\"none\" stroke=\"#F4C276\" stroke-width=\"2.7\" stroke-linecap=\"round\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-perl\"\nname = \"Perl\"\nversion = \"0.1.0\"\ndescription = \"Language support for Perl with Perl Navigator.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"perlnavigator\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-perl-0.1.0.zip",
-      "sha256": "52edad74a85fa492d644ffe1799016e985f3e103cab9d4d3de0c05804063fb31"
+      "manifest": "id = \"tige-perl\"\nname = \"Perl\"\nversion = \"0.1.1\"\ndescription = \"Language support for Perl with Perl Navigator.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"perlnavigator\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-perl-0.1.1.zip",
+      "sha256": "cdd660fd868a2dbc1fe6c8d7945a11317c76061f5642bc0dc0f7f247ef49970a",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>Perl</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#1D3B38\"/>\n      <stop offset=\"1\" stop-color=\"#122A29\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#3B635A\"/>\n  <path d=\"M23 46V18h10a8 8 0 0 1 0 16H23\" fill=\"none\" stroke=\"#8FE6D0\" stroke-width=\"4.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <circle cx=\"42.5\" cy=\"43\" r=\"6\" fill=\"#D7FFF4\"/>\n  <circle cx=\"44\" cy=\"41\" r=\"1.8\" fill=\"#FFFFFF\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-powershell\"\nname = \"PowerShell\"\nversion = \"0.1.0\"\ndescription = \"Language support from PowerShell Editor Services.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"powershell-editor-services\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-powershell-0.1.0.zip",
-      "sha256": "3a5a815b070a81e83fa4859d81b39ed68a1466e675fe1cfe9390262bfa5d16fa"
+      "manifest": "id = \"tige-powershell\"\nname = \"PowerShell\"\nversion = \"0.1.1\"\ndescription = \"Language support from PowerShell Editor Services.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"powershell-editor-services\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-powershell-0.1.1.zip",
+      "sha256": "b3723b20a5eb7d3efaca40b518c8892c9dd178ccb51508088639f192d6b1b743",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>PowerShell</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#233956\"/>\n      <stop offset=\"1\" stop-color=\"#17243C\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#415A7D\"/>\n  <path d=\"m19 20-5 24h29l6-24Z\" fill=\"#98C6FF\" fill-opacity=\".25\" stroke=\"#98C6FF\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/>\n  <path d=\"m23 25 6 7-8 6m11 0h9\" fill=\"none\" stroke=\"#D9EAFF\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-protobuf\"\nname = \"Protocol Buffers\"\nversion = \"0.1.0\"\ndescription = \"Language support for Protocol Buffers with Buf.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"buf\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-protobuf-0.1.0.zip",
-      "sha256": "d249174892fd73f8a4d72b1df93c30c137cfd6fe6aa7547ab26050280e5f48c8"
+      "manifest": "id = \"tige-protobuf\"\nname = \"Protocol Buffers\"\nversion = \"0.1.1\"\ndescription = \"Language support for Protocol Buffers with Buf.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"buf\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-protobuf-0.1.1.zip",
+      "sha256": "0a29957333c783c913b0e0613defa56831cefebf14093e05e4b4629d2e249faa",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>Protocol Buffers</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#1D3B38\"/>\n      <stop offset=\"1\" stop-color=\"#122A29\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#3B635A\"/>\n  <path d=\"M25 22h10m-5 0v20m0 0h6\" fill=\"none\" stroke=\"#D7FFF4\" stroke-width=\"2.4\" stroke-linecap=\"round\"/>\n  <rect x=\"14\" y=\"17\" width=\"12\" height=\"11\" rx=\"2.4\" fill=\"#8FE6D0\"/>\n  <rect x=\"36\" y=\"17\" width=\"13\" height=\"11\" rx=\"2.4\" fill=\"#8FE6D0\"/>\n  <rect x=\"36\" y=\"36\" width=\"13\" height=\"12\" rx=\"2.4\" fill=\"#D7FFF4\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-r\"\nname = \"R\"\nversion = \"0.1.0\"\ndescription = \"Language support for R.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"r-languageserver\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-r-0.1.0.zip",
-      "sha256": "632f69966053035c5861a0911127e836922fa74d79bed3d0f243ba035a759705"
+      "manifest": "id = \"tige-r\"\nname = \"R\"\nversion = \"0.1.1\"\ndescription = \"Language support for R.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"r-languageserver\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-r-0.1.1.zip",
+      "sha256": "4469cfa6c48793c1c35d1c00ef5dd942d58bd0dca3abb0bfc2526076fe4bcbf2",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>R</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#233956\"/>\n      <stop offset=\"1\" stop-color=\"#17243C\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#415A7D\"/>\n  <ellipse cx=\"31\" cy=\"32\" rx=\"19\" ry=\"12.5\" fill=\"none\" stroke=\"#98C6FF\" stroke-width=\"2.3\" stroke-opacity=\".6\"/>\n  <path d=\"M25 46V19h10a7.5 7.5 0 1 1 0 15H25m10 0 10 12\" fill=\"none\" stroke=\"#D9EAFF\" stroke-width=\"4.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-scala\"\nname = \"Scala\"\nversion = \"0.1.0\"\ndescription = \"Language support for Scala with Metals.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"metals\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-scala-0.1.0.zip",
-      "sha256": "64e9019992b84b63bbc3cd3a70a45230987bc96fd2f2ac83565567870da6be00"
+      "manifest": "id = \"tige-scala\"\nname = \"Scala\"\nversion = \"0.1.1\"\ndescription = \"Language support for Scala with Metals.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"metals\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-scala-0.1.1.zip",
+      "sha256": "d3a6420855bd1fb62e68dbf052cb6d218482f35e09fdd92f7422f9d7fa801ea0",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>Scala</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#432931\"/>\n      <stop offset=\"1\" stop-color=\"#2D2028\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#7B4853\"/>\n  <path d=\"M19 20c11 1 18-1 26-5v7c-8 4-15 6-26 5Zm0 11c11 1 18-1 26-5v7c-8 4-15 6-26 5Zm0 11c11 1 18-1 26-5v7c-8 4-15 6-26 5Z\" fill=\"#FA8992\"/>\n  <path d=\"M19 20c11 1 18-1 26-5m-26 16c11 1 18-1 26-5m-26 16c11 1 18-1 26-5\" fill=\"none\" stroke=\"#FFD1C2\" stroke-width=\"1.3\" stroke-linecap=\"round\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-shell\"\nname = \"Shell Script\"\nversion = \"0.1.0\"\ndescription = \"Language support for shell scripts with Bash Language Server.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"bash-language-server\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-shell-0.1.0.zip",
-      "sha256": "8386469719a49619c5b5cd200abc315efba80fb87a5e3bfa218b17da14218066"
+      "manifest": "id = \"tige-shell\"\nname = \"Shell Script\"\nversion = \"0.1.1\"\ndescription = \"Language support for shell scripts with Bash Language Server.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"bash-language-server\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-shell-0.1.1.zip",
+      "sha256": "1d0d195cb5eaaa77daf78220148d3d23d374f7196fd229eaca6ce7440c1b8b7b",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>Shell Script</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#263E34\"/>\n      <stop offset=\"1\" stop-color=\"#192B26\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#466451\"/>\n  <rect x=\"13\" y=\"17\" width=\"38\" height=\"30\" rx=\"5\" fill=\"none\" stroke=\"#A6E3A4\" stroke-width=\"2.4\"/>\n  <path d=\"M13 23h38m-21 6h-5a3 3 0 1 0 0 6h3a3 3 0 1 1 0 6h-5m4-14v16m8-3h8\" fill=\"none\" stroke=\"#E3F6CA\" stroke-width=\"2.2\" stroke-linecap=\"round\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-sql\"\nname = \"SQL\"\nversion = \"0.1.0\"\ndescription = \"Language support for SQL with sqls.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"sqls\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-sql-0.1.0.zip",
-      "sha256": "1726c1317d667e182e7e072d27101ad3e383ea22aa01675c94271786814e2731"
+      "manifest": "id = \"tige-sql\"\nname = \"SQL\"\nversion = \"0.1.1\"\ndescription = \"Language support for SQL with sqls.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"sqls\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-sql-0.1.1.zip",
+      "sha256": "ea9471d22aa1e16e64f49f264952fb6645db953cbc23e10228c29c1c2fb4ba72",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>SQL</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#173747\"/>\n      <stop offset=\"1\" stop-color=\"#10232E\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#345C71\"/>\n  <path d=\"M18 23v19c0 4 6 7 14 7s14-3 14-7V23\" fill=\"#81DCEC\" fill-opacity=\".22\" stroke=\"#81DCEC\" stroke-width=\"2.5\"/>\n  <ellipse cx=\"32\" cy=\"23\" rx=\"14\" ry=\"7\" fill=\"#81DCEC\"/>\n  <path d=\"M18 33c0 4 6 7 14 7s14-3 14-7\" fill=\"none\" stroke=\"#D9F7FA\" stroke-width=\"2.1\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-svelte\"\nname = \"Svelte\"\nversion = \"0.1.0\"\ndescription = \"Language support for Svelte components.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"svelte-language-server\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-svelte-0.1.0.zip",
-      "sha256": "31e15eaab14b844c92672e815f41188143254c290646df57a1046d5a3622ebdd"
+      "manifest": "id = \"tige-svelte\"\nname = \"Svelte\"\nversion = \"0.1.1\"\ndescription = \"Language support for Svelte components.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"svelte-language-server\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-svelte-0.1.1.zip",
+      "sha256": "9d668b0c4e121b360a3da1155612a844beaa779fb46e4887ae6265d10b992f0b",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>Svelte</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#432D3C\"/>\n      <stop offset=\"1\" stop-color=\"#2F202C\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#6D495F\"/>\n  <path d=\"M46 23a8.2 8.2 0 0 0-12-7L21 25a8 8 0 0 0 1 13m20-12a8 8 0 0 1 1 13l-13 9a8.2 8.2 0 0 1-12-7m20-15-12 8m12-4-12 8\" fill=\"none\" stroke=\"#F2A5B9\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <path d=\"m37 22 3-2m-16 24 3-2\" fill=\"none\" stroke=\"#FFD8C6\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-swift\"\nname = \"Swift\"\nversion = \"0.1.0\"\ndescription = \"Language support for Swift with SourceKit-LSP.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"sourcekit-lsp\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-swift-0.1.0.zip",
-      "sha256": "a9d5ba6224bc5b3718a294c675efc22ca962bec42890d9b2d42bd308eb5b5343"
+      "manifest": "id = \"tige-swift\"\nname = \"Swift\"\nversion = \"0.1.1\"\ndescription = \"Language support for Swift with SourceKit-LSP.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"sourcekit-lsp\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-swift-0.1.1.zip",
+      "sha256": "83be791e1e1a228cf9e949e3efa4524a70d28584aad3dcfd88136c62b74c2c7d",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>Swift</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#45362A\"/>\n      <stop offset=\"1\" stop-color=\"#302820\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#715743\"/>\n  <path d=\"M13 23c7 5 13 8 19 10-6-7-9-12-11-17 8 8 14 12 19 14-1-6-2-9-5-15 11 8 15 17 11 26l6 8-10-4c-10 5-21 0-29-12l9 5Z\" fill=\"#F4C276\"/>\n  <path d=\"M16 33c8 8 16 11 24 7\" fill=\"none\" stroke=\"#FFE5AA\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-tailwindcss\"\nname = \"Tailwind CSS\"\nversion = \"0.1.0\"\ndescription = \"Class name completion, previews, and diagnostics in projects that use Tailwind CSS.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"tailwindcss-language-server\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-tailwindcss-0.1.0.zip",
-      "sha256": "d017ec559b456e6a614e1b71a3d3ab5999ce6e90a2bd6f6438750c852df99217"
+      "manifest": "id = \"tige-tailwindcss\"\nname = \"Tailwind CSS\"\nversion = \"0.1.1\"\ndescription = \"Class name completion, previews, and diagnostics in projects that use Tailwind CSS.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"tailwindcss-language-server\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-tailwindcss-0.1.1.zip",
+      "sha256": "57f10a6fc15187f76f60e9febd5c1d4242f105eaae74e062b87fdd682fa77580",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>Tailwind CSS</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#17384A\"/>\n      <stop offset=\"1\" stop-color=\"#0A1D2B\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#326177\"/>\n  <path d=\"M14 27c5-10 11-14 19-10 4 2 5 5 9 5 3 0 6-2 8-6-2 11-9 16-17 12-4-2-6-5-9-5-4 0-7 2-10 4Z\" fill=\"#7FE7F4\"/>\n  <path d=\"M14 46c5-10 11-14 19-10 4 2 5 5 9 5 3 0 6-2 8-6-2 11-9 16-17 12-4-2-6-5-9-5-4 0-7 2-10 4Z\" fill=\"#39B9D6\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-terraform\"\nname = \"Terraform\"\nversion = \"0.1.0\"\ndescription = \"Language support for Terraform and Terraform variable files.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"terraform-ls\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-terraform-0.1.0.zip",
-      "sha256": "30df80eeee2dfcd2c60c4d1a021d8dc8fe4dd6437596f038f32f1ac4548cf13c"
+      "manifest": "id = \"tige-terraform\"\nname = \"Terraform\"\nversion = \"0.1.1\"\ndescription = \"Language support for Terraform and Terraform variable files.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"terraform-ls\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-terraform-0.1.1.zip",
+      "sha256": "7c97ea35a42bec74799d24c4a77b14f48ca93862b03220973020107cb85597cf",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>Terraform</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#342753\"/>\n      <stop offset=\"1\" stop-color=\"#201634\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#574481\"/>\n  <path d=\"m15 16 11 6v13l-11-6Zm14 8 11 6v13l-11-6Zm0 16 11 6v7l-11-6Z\" fill=\"#B6A3FF\"/>\n  <path d=\"m43 30 7-4v13l-7 4Z\" fill=\"#E4DBFF\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-toml\"\nname = \"TOML\"\nversion = \"0.1.0\"\ndescription = \"Language support for TOML with Taplo.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"taplo\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-toml-0.1.0.zip",
-      "sha256": "2286b2ccbcd1f0948f9b434679e620cb895ef39bcc1d74684b3832b9b1f2f537"
+      "manifest": "id = \"tige-toml\"\nname = \"TOML\"\nversion = \"0.1.1\"\ndescription = \"Language support for TOML with Taplo.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"taplo\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-toml-0.1.1.zip",
+      "sha256": "da2d6e2a8cf8f4f66c386546be4b955e022a7ce34f6001264d00344f9c7ce661",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>TOML</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#45362A\"/>\n      <stop offset=\"1\" stop-color=\"#302820\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#715743\"/>\n  <rect x=\"15.5\" y=\"17\" width=\"33\" height=\"30\" rx=\"4\" fill=\"none\" stroke=\"#F4C276\" stroke-width=\"2.6\"/>\n  <path d=\"M15.5 25h33m-22 0v22m6-15h9m-9 7h9\" fill=\"none\" stroke=\"#FFE5AA\" stroke-width=\"2.3\" stroke-linecap=\"round\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-vue\"\nname = \"Vue\"\nversion = \"0.1.0\"\ndescription = \"Language support for Vue components.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"vue-language-server\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-vue-0.1.0.zip",
-      "sha256": "41a6e39bbf8bb3b64b6a37e6792246b33b3936b000c8eaaf8015c84fd9aca6ea"
+      "manifest": "id = \"tige-vue\"\nname = \"Vue\"\nversion = \"0.1.1\"\ndescription = \"Language support for Vue components.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"vue-language-server\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-vue-0.1.1.zip",
+      "sha256": "2e0e8ef01e8bf3c6a5aaa1ca0a677a2622d39e1436b8c033f11c9d5e967710c8",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>Vue</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#263E34\"/>\n      <stop offset=\"1\" stop-color=\"#192B26\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#466451\"/>\n  <path d=\"m12 19 20 31 20-31H41L32 34l-9-15Z\" fill=\"#A6E3A4\"/>\n  <path d=\"m23 19 9 15 9-15h-6l-3 5-3-5Z\" fill=\"#E3F6CA\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-xml\"\nname = \"XML\"\nversion = \"0.1.0\"\ndescription = \"Language support for XML with LemMinX.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"lemminx\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-xml-0.1.0.zip",
-      "sha256": "e62258ad0ad0ff51f10de90918d02399a687673c477f900dff7efb2b00c88cb3"
+      "manifest": "id = \"tige-xml\"\nname = \"XML\"\nversion = \"0.1.1\"\ndescription = \"Language support for XML with LemMinX.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"lemminx\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-xml-0.1.1.zip",
+      "sha256": "2eada5e916848c03e0f02d8c88d5564182fcd5809bd10dcdbab52a96de1f8213",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>XML</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#45362A\"/>\n      <stop offset=\"1\" stop-color=\"#302820\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#715743\"/>\n  <path d=\"m23 24-9 8 9 8m18-16 9 8-9 8m-5-20-8 24\" fill=\"none\" stroke=\"#F4C276\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <circle cx=\"37\" cy=\"17.3\" r=\"1.7\" fill=\"#FFE5AA\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-yaml\"\nname = \"YAML\"\nversion = \"0.1.0\"\ndescription = \"Language support for YAML.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"yaml-language-server\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-yaml-0.1.0.zip",
-      "sha256": "0b9bd57ef0651d6a8bc3c93a159610cd9d036020768de00cffb0cca44423921b"
+      "manifest": "id = \"tige-yaml\"\nname = \"YAML\"\nversion = \"0.1.1\"\ndescription = \"Language support for YAML.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"yaml-language-server\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-yaml-0.1.1.zip",
+      "sha256": "dc66cb7e36f29a8365c911ea7027ea9bf095ca7b0428b60ce1c77db45609f558",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>YAML</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#432D3C\"/>\n      <stop offset=\"1\" stop-color=\"#2F202C\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#6D495F\"/>\n  <path d=\"m22 23 10 12 10-12M32 35v10\" fill=\"none\" stroke=\"#F2A5B9\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <circle cx=\"21\" cy=\"21\" r=\"4\" fill=\"#FFD8C6\"/>\n  <circle cx=\"43\" cy=\"21\" r=\"4\" fill=\"#FFD8C6\"/>\n  <circle cx=\"32\" cy=\"46\" r=\"4\" fill=\"#FFD8C6\"/>\n</svg>\n"
     },
     {
-      "manifest": "id = \"tige-zig\"\nname = \"Zig\"\nversion = \"0.1.0\"\ndescription = \"Language support for Zig with ZLS.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"zls\"]\n",
-      "url": "https://github.com/erickaito153/tige-plugins/releases/download/lsp-plugins-v1/tige-zig-0.1.0.zip",
-      "sha256": "c0236ee4dc6c4b2c2d3f90d9172d2b316c09cf6aa24e3af3ae4209ebeefdd4f8"
+      "manifest": "id = \"tige-zig\"\nname = \"Zig\"\nversion = \"0.1.1\"\ndescription = \"Language support for Zig with ZLS.\"\ntige-api = \"0.1\"\n\n[contributes]\nlanguage-servers = [\"zls\"]\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/plugin-artwork-v1/tige-zig-0.1.1.zip",
+      "sha256": "a797400ed3ea3135591068f2b5ab41f097862aeed3d0e694bc1734642a9a598a",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>Zig</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#3E3825\"/>\n      <stop offset=\"1\" stop-color=\"#2B271A\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#6C5C38\"/>\n  <path d=\"M16 18h33L28 42h19l-4 5H15l22-24H19Z\" fill=\"#F4D773\"/>\n  <path d=\"m18 18-5 7h8l4-7Zm25 29 8-8h-7l-7 8Z\" fill=\"#FFF0AE\"/>\n</svg>\n"
     }
   ]
 }

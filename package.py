@@ -18,6 +18,8 @@ def package(source, tag, assets):
         raise ValueError(f"Unexpected package name {name!r}")
     # Ship only manifest-declared files, referenced icon assets and distribution notices.
     files = {"plugin.toml"}
+    if (source / "icon.svg").is_file():
+        files.add("icon.svg")
     if "wasm" in manifest:
         files.add(manifest["wasm"])
     contributes = manifest.get("contributes", {})
@@ -53,7 +55,10 @@ def package(source, tag, assets):
             info.external_attr = 0o100644 << 16
             archive.writestr(info, path.read_bytes(), compress_type=ZIP_DEFLATED)
     print(name, len(payload), "files")
-    return {"manifest": text, "url": f"{RELEASES}/{tag}/{name}", "sha256": hashlib.sha256(asset.read_bytes()).hexdigest()}
+    entry = {"manifest": text, "url": f"{RELEASES}/{tag}/{name}", "sha256": hashlib.sha256(asset.read_bytes()).hexdigest()}
+    if "icon.svg" in payload:
+        entry["iconSvg"] = payload["icon.svg"].read_bytes().decode("utf-8")
+    return entry
 
 
 def main():
