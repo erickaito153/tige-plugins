@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "plugins": [
+    {
+      "manifest": "id = \"tige-prettier\"\nname = \"Prettier\"\nversion = \"0.1.0\"\ntige-api = \"0.1\"\ndescription = \"Format JavaScript, TypeScript, CSS, HTML, Markdown, and more with Prettier. Includes Prettier 3.10.1.\"\nauthors = [\"Tige contributors\"]\nhomepage = \"https://prettier.io/\"\n",
+      "url": "https://github.com/erickaito153/tige-plugins/releases/download/prettier-v0.1.0/tige-prettier-0.1.0.zip",
+      "sha256": "a7c63dd6d71e4d3921a086f2eaec2eb9753dcbe00aa666c9b1cbe53208ababb2",
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <title>Prettier</title>\n  <defs>\n    <linearGradient id=\"tile\" x2=\"1\" y2=\"1\">\n      <stop stop-color=\"#283B4A\"/>\n      <stop offset=\"1\" stop-color=\"#192733\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"1.5\" y=\"1.5\" width=\"61\" height=\"61\" rx=\"14\" fill=\"url(#tile)\" stroke=\"#456071\"/>\n  <path d=\"M17 19h9m12 26h9\" fill=\"none\" stroke=\"#FCC674\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n  <path d=\"M32 19h15M17 45h15\" fill=\"none\" stroke=\"#8FE0D4\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n  <path d=\"M17 27.7h16m7 0h7\" fill=\"none\" stroke=\"#B0C7FA\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n  <path d=\"M17 36.3h8m7 0h15\" fill=\"none\" stroke=\"#F29DA6\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n</svg>\n"
+    }
+  ]
+}
